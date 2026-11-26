@@ -1,4 +1,4 @@
-Apa itu Information Gathering?
+### **Apa itu Information Gathering?**
 Information Gathering adalah proses mengumpulkan informasi mengenai suatu target untuk memahami karakteristik, infrastruktur, teknologi, aset, dan kemungkinan titik paparan keamanannya.
 
 Dalam cybersecurity, Information Gathering merupakan salah satu tahapan awal sebelum melakukan pengujian keamanan.
@@ -21,9 +21,9 @@ Semua pertanyaan tersebut termasuk bagian dari Information Gathering.
 
 ***
 
-Dua metode utama Information Gathering
+**### Dua metode utama Information Gathering**
 
-A. Passive Information Gathering
+_A. Passive Information Gathering_
 
 Mengumpulkan informasi dari sumber yang sudah tersedia tanpa berinteraksi langsung dengan sistem target.
 
@@ -35,7 +35,7 @@ Contoh:
 - Arsip website
 - Informasi publik perusahaan
 
-B. Active Information Gathering
+_B. Active Information Gathering_
 
 Mengumpulkan informasi melalui interaksi langsung dengan sistem target yang telah diizinkan untuk diuji.
 
@@ -50,21 +50,19 @@ Perbedaan utamanya: Passive berusaha memperoleh informasi dari sumber yang sudah
 
 ***
 
-Apa saja yang harus dikumpulkan? Ini adalah kategori yang perlu kamu kuasai.No. 
+### **Apa saja yang harus dikumpulkan? Ini adalah kategori yang perlu kamu kuasai.**
 
-| Kategori | Informasi
-
-1 | Domain | Domain utama, registrar, WHOIS
-2 | DNS | A, AAAA, MX, NS, TXT, CNAME
-3 | Subdomain | Subdomain yang ditemukan
-4 | IP Address | IPv4, IPv6, ASN
-5 | Hosting | Provider, server, cloud
-6 | Technology | CMS, framework, bahasa pemrograman
-7 | Web Server | Apache, Nginx, IIS
-8 | Network | Port dan service
-9 | SSL/TLS | Sertifikat dan konfigurasi
-10 | Exposure | Informasi atau layanan yang terekspos
-11 | Organization | Perusahaan dan aset publik
-12 | Public Data | Dokumen dan informasi publik
+1. Domain - Domain utama, registrar, WHOIS
+2. DNS - A, AAAA, MX, NS, TXT, CNAME
+3. Subdomain - Subdomain yang ditemukan
+4. IP Address - IPv4, IPv6, ASN
+5. Hosting - Provider, server, cloud
+6. Technology - CMS, framework, bahasa pemrograman
+7. Web Server - Apache, Nginx, IIS
+8. Network - Port dan service
+9. SSL/TLS - Sertifikat dan konfigurasi
+10. Exposure - Informasi atau layanan yang terekspos
+11. Organization - Perusahaan dan aset publik
+12. Public Data - Dokumen dan informasi publik
 
 Jangan langsung menganggap semua temuan merupakan kerentanan. Information Gathering bertujuan mengumpulkan fakta terlebih dahulu.
