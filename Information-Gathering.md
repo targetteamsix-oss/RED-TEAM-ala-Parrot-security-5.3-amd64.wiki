@@ -1,8 +1,59 @@
-<html>
-<body>
-<!--StartFragment--><h2><span><strong>1. Apa itu Information Gathering?</strong></span></h2><p><span>Information Gathering adalah proses mengumpulkan informasi mengenai suatu target untuk memahami karakteristik, infrastruktur, teknologi, aset, dan kemungkinan titik paparan keamanannya.</span></p><p><span>Dalam cybersecurity, Information Gathering merupakan salah satu tahapan awal sebelum melakukan pengujian keamanan.</span></p><p><span>Contohnya, kamu mendapatkan izin untuk melakukan security assessment terhadap:</span></p><p><code><span>example.com</span></code></p><p><span>Kamu belum melakukan eksploitasi apa pun. Kamu ingin mengetahui:</span></p><ul><li><div><div><p><span>Siapa pemilik atau pengelola domain?</span></p></div></div></li><li><div><div><p><span>Kapan domain didaftarkan?</span></p></div></div></li><li><div><div><p><span>Apa saja subdomain-nya?</span></p></div></div></li><li><div><div><p><span>Server apa yang digunakan?</span></p></div></div></li><li><div><div><p><span>IP address-nya berapa?</span></p></div></div></li><li><div><div><p><span>Teknologi apa yang digunakan?</span></p></div></div></li><li><div><div><p><span>Apakah ada port yang terbuka?</span></p></div></div></li><li><div><div><p><span>Apakah ada layanan yang terekspos?</span></p></div></div></li><li><div><div><p><span>Apakah ada informasi sensitif yang tidak sengaja dipublikasikan?</span></p></div></div></li></ul><p><span>Semua pertanyaan tersebut termasuk bagian dari Information Gathering.</span></p><h2><span><strong>2. Posisi Information Gathering dalam proses Red Team</strong></span></h2><div><h2><span><strong>Red Team Methodology</strong></span></h2><ol><li><div><div><p><span><span><strong>Planning &amp; Scoping</strong></span></span></p><p><span>Menentukan target, tujuan, batasan, dan izin pengujian.</span></p></div></div></li><li><div><div><p><span><span><strong>Information Gathering</strong></span></span></p><p><span>Mengumpulkan informasi tentang target.</span></p><div>Kita belajar di sini</div></div></div></li><li><div><div><p><span><span><strong>Reconnaissance &amp; Enumeration</strong></span></span></p><p><span>Memetakan aset dan menggali informasi layanan lebih dalam.</span></p></div></div></li><li><div><div><p><span><span><strong>Vulnerability Assessment</strong></span></span></p><p><span>Mengidentifikasi kelemahan keamanan.</span></p></div></div></li><li><div><div><p><span><span><strong>Exploitation</strong></span></span></p><p><span>Menguji apakah kelemahan dapat dieksploitasi dalam ruang lingkup izin.</span></p></div></div></li><li><div><div><p><span><span><strong>Post-Exploitation</strong></span></span></p><p><span>Mengevaluasi dampak akses yang berhasil diperoleh.</span></p></div></div></li><li><div><div><p><span><span><strong>Reporting</strong></span></span></p><p><span>Mendokumentasikan temuan, bukti, risiko, dan rekomendasi.</span></p></div></div></li></ol></div><p><span>Catatan: Reconnaissance merupakan bagian yang beririsan dengan Information Gathering. Keduanya tidak selalu dipisahkan secara kaku dalam setiap metodologi.</span></p><h2><span><strong>3. Dua metode utama Information Gathering</strong></span></h2><div><div><div><div><a href="https://images.openai.com/static-rsc-4/GiJzE3lcO4AzlDyqM-I8BF2wOap3p3CQAoTKNGbVabfPiRfK4kIwRkV9pSIQCA7uhvHxZJ8Gan2GcuC6DGBE-AokuJOi9E_r6G01hWm-PrRjeE1IC6VL0eggeu-NongNs6kfcQbP6q-IpXgOH8M43DHZyGfd4wRnsuTJxhOf0G8?purpose=inline">Dive   into   OSINT:   Your   Path   to   Becoming   an   Investigator</a><div><div></div></div><div></div><div><div><div><div><span><span></span></span><div></div></div></div></div></div></div></div><div><p><span><span><strong>A. Passive Information Gathering</strong></span></span></p><p><span>Mengumpulkan informasi dari sumber yang sudah tersedia tanpa berinteraksi langsung dengan sistem target.</span></p><p><span>Contoh:</span></p><ul><li><div><div><p><span>WHOIS</span></p></div></div></li><li><div><div><p><span>DNS records publik</span></p></div></div></li><li><div><div><p><span>Search engine</span></p></div></div></li><li><div><div><p><span>Certificate Transparency</span></p></div></div></li><li><div><div><p><span>Arsip website</span></p></div></div></li><li><div><div><p><span>Informasi publik perusahaan</span></p></div></div></li></ul></div></div><div></div><div><div><div><a href="https://images.openai.com/static-rsc-4/wdZ8D2wGwAQPRMCLj_TCtNbIEfdBVya-rof0xHv6kuvtNh3zyoXY17RpT1mclKoAZUUHL6BFQXWTPHvRj6hmmqgfg7GEzpirXwABGkO8xthBPWnEXTSbEbuYnWpK3vP74yroi1W9pMDbDFsd2uipKG99R71tdDxGwncVK58Byts?purpose=inline">Tutorial: Reconnaissance &amp; Enumeration Metasploitable 2 dengan Nmap | by Feren Public | Medium</a><div><div></div></div><div></div><div><div><div><div><span><span></span></span><div></div></div></div></div></div></div></div><div><p><span><span><strong>B. Active Information Gathering</strong></span></span></p><p><span>Mengumpulkan informasi melalui interaksi langsung dengan sistem target yang telah diizinkan untuk diuji.</span></p><p><span>Contoh:</span></p><ul><li><div><div><p><span>DNS queries langsung</span></p></div></div></li><li><div><div><p><span>HTTP header inspection</span></p></div></div></li><li><div><div><p><span>Service detection</span></p></div></div></li><li><div><div><p><span>Port scanning</span></p></div></div></li><li><div><div><p><span>Technology fingerprinting</span></p></div></div></li></ul></div></div></div><p><span><span><strong>Perbedaan utamanya:</strong></span></span><span> Passive berusaha memperoleh informasi dari sumber yang sudah ada. Active melibatkan komunikasi langsung dengan target dan bisa menghasilkan jejak aktivitas atau dampak operasional.</span></p><h2><span><strong>4. Apa saja yang harus dikumpulkan?</strong></span></h2><p><span>Ini adalah kategori yang perlu kamu kuasai.</span></p><div><div>
-No. | Kategori | Informasi
--- | -- | --
+Apa itu Information Gathering?
+Information Gathering adalah proses mengumpulkan informasi mengenai suatu target untuk memahami karakteristik, infrastruktur, teknologi, aset, dan kemungkinan titik paparan keamanannya.
+
+Dalam cybersecurity, Information Gathering merupakan salah satu tahapan awal sebelum melakukan pengujian keamanan.
+
+Contohnya, kamu mendapatkan izin untuk melakukan security assessment terhadap:
+
+example.com
+
+Kamu belum melakukan eksploitasi apa pun. Kamu ingin mengetahui:
+- Siapa pemilik atau pengelola domain?
+- Kapan domain didaftarkan?
+- Apa saja subdomain-nya?
+- Server apa yang digunakan?
+- IP address-nya berapa?
+- Teknologi apa yang digunakan?
+- Apakah ada port yang terbuka?
+- Apakah ada layanan yang terekspos?
+- Apakah ada informasi sensitif yang tidak sengaja dipublikasikan?
+Semua pertanyaan tersebut termasuk bagian dari Information Gathering.
+
+***
+
+Dua metode utama Information Gathering
+
+A. Passive Information Gathering
+
+Mengumpulkan informasi dari sumber yang sudah tersedia tanpa berinteraksi langsung dengan sistem target.
+
+Contoh:
+- WHOIS
+- DNS records publik
+- Search engine
+- Certificate Transparency
+- Arsip website
+- Informasi publik perusahaan
+
+B. Active Information Gathering
+
+Mengumpulkan informasi melalui interaksi langsung dengan sistem target yang telah diizinkan untuk diuji.
+
+Contoh:
+- DNS queries langsung
+- HTTP header inspection
+- Service detection
+- Port scanning
+- Technology fingerprinting
+
+Perbedaan utamanya: Passive berusaha memperoleh informasi dari sumber yang sudah ada. Active melibatkan komunikasi langsung dengan target dan bisa menghasilkan jejak aktivitas atau dampak operasional.
+
+***
+
+Apa saja yang harus dikumpulkan? Ini adalah kategori yang perlu kamu kuasai.No. 
+
+| Kategori | Informasi
+
 1 | Domain | Domain utama, registrar, WHOIS
 2 | DNS | A, AAAA, MX, NS, TXT, CNAME
 3 | Subdomain | Subdomain yang ditemukan
@@ -16,6 +67,4 @@ No. | Kategori | Informasi
 11 | Organization | Perusahaan dan aset publik
 12 | Public Data | Dokumen dan informasi publik
 
-</div></div><p><span>Jangan langsung menganggap semua temuan merupakan kerentanan. Information Gathering bertujuan mengumpulkan fakta terlebih dahulu.</span></p><!--EndFragment-->
-</body>
-</html>
+Jangan langsung menganggap semua temuan merupakan kerentanan. Information Gathering bertujuan mengumpulkan fakta terlebih dahulu.
